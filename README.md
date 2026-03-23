@@ -1,4 +1,7 @@
-# job-portal-api
+# job-portal-api (FE-Angular, BE-Node.js + Express, DB-MongoDB)
+#BE: bắt buộc viết theo mô hình Restful (dùng MVC = 0đ), sử dụng nodejs+extension, viết theo cấu trúc folder/file ở trên lớp (70%), CSDL tuỳ chọn 
+FE: Sử dụng các công nghệ Angular(không có js), React, Vue, HTML/CSS, android, ios, flutter, ... để đọc và hiển thị dữ liệu từ API của BE. (30%, không chấm xấu đẹp, chỉ chấm cover chức năng)
+Lưu ý : không viết FE (trừ mỗi thành viên 5đ)
 # 1. Leader + Auth + Middleware
 JWT login/register
 Middleware auth
