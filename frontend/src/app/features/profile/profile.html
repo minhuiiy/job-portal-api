@@ -1,0 +1,32 @@
+<div class="glass-card profile-container" *ngIf="!loading">
+    <div class="header">
+        <div class="avatar">{{ user.name.charAt(0).toUpperCase() }}</div>
+        <div class="info">
+            <h2>{{ user.name }}</h2>
+            <span class="badge">{{ user.role === 'recruiter' ? 'Nhà tuyển dụng' : 'Ứng viên' }}</span>
+        </div>
+        <button class="logout-btn" (click)="logout()">Đăng xuất</button>
+    </div>
+
+    <div class="content">
+        <h3>Thông tin cá nhân</h3>
+        <form (submit)="onUpdate()">
+            <div class="form-group">
+                <label>Tên đầy đủ</label>
+                <input type="text" name="name" [(ngModel)]="name">
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="email" [(ngModel)]="email">
+            </div>
+            <button type="submit" [disabled]="updating" class="update-btn">
+                {{ updating ? 'Đang lưu...' : 'Lưu thay đổi' }}
+            </button>
+        </form>
+    </div>
+
+    <p class="success-msg" *ngIf="message">{{ message }}</p>
+    <p class="error-msg" *ngIf="error">{{ error }}</p>
+</div>
+
+<div *ngIf="loading" class="loading">Đang tải hồ sơ...</div>

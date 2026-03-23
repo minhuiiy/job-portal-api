@@ -18,7 +18,6 @@ Recruiter logic
 Apply job
 Chống apply trùng
 Trạng thái CV
-
 # 5. Search + Filter + Stats
 Search job
 Filter (salary, location)

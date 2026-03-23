@@ -1,0 +1,39 @@
+<div class="glass-card register-container">
+    <h2>Tạo tài khoản mới</h2>
+    <p class="subtitle">Bắt đầu hành trình của bạn ngay hôm nay</p>
+
+    <form (submit)="onSubmit($event)">
+        <div class="form-group">
+            <label>Tên đầy đủ</label>
+            <input type="text" name="name" [(ngModel)]="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" [(ngModel)]="email" placeholder="email@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label>Mật khẩu</label>
+            <input type="password" name="password" [(ngModel)]="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group">
+            <label>Loại tài khoản</label>
+            <select name="role" [(ngModel)]="role">
+                <option value="candidate">Ứng viên</option>
+                <option value="recruiter">Nhà tuyển dụng</option>
+            </select>
+        </div>
+
+        <button type="submit" [disabled]="loading">
+            {{ loading ? 'Đang xử lý...' : 'Đăng ký' }}
+        </button>
+    </form>
+
+    <div class="footer">
+        Đã có tài khoản? <a routerLink="/login">Đăng nhập</a>
+    </div>
+
+    <p class="error-msg" *ngIf="error">{{ error }}</p>
+</div>

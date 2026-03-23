@@ -1,0 +1,26 @@
+<div class="glass-card login-container">
+    <h2>Chào mừng trở lại</h2>
+    <p class="subtitle">Đăng nhập để tiếp tục với Job Portal</p>
+
+    <form (submit)="onSubmit($event)">
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" [(ngModel)]="email" placeholder="Nhập email của bạn" required>
+        </div>
+
+        <div class="form-group">
+            <label>Mật khẩu</label>
+            <input type="password" name="password" [(ngModel)]="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" [disabled]="loading">
+            {{ loading ? 'Đang xử lý...' : 'Đăng nhập' }}
+        </button>
+    </form>
+
+    <div class="footer">
+        Chưa có tài khoản? <a routerLink="/register">Đăng ký ngay</a>
+    </div>
+
+    <p class="error-msg" *ngIf="error">{{ error }}</p>
+</div>
